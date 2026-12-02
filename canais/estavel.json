@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "notes": "Studydesk 0.2.0 — atualização com um clique",
+  "pub_date": "2026-12-02T23:39:58Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Linkozitos/studydesk-releases/releases/download/v0.2.0/Studydesk_0.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWtaMG9idzZhRWZoZFd0cTJGaTVTbCtjZXhKVWlYSmR0UUlFZFNiS3d6QVcyMUp4N0U5Mi9JbytOZU81ZHdoWTNzcHFMMmFyU3dZazVBYndYVTh6cURTSlZtemVTOHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0MTcwCWZpbGU6U3R1ZHlkZXNrXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAp5N0pWZERIaTcwMFNaL1VkdkxWYWlIaEppeExKU3lqSXN3L2Nnb1BFUzQvbkVMMGhNeHhveUwwak9zOE8xSkN0OGNTc0tqVFpKRU9mWCtRcnRGb0VBZz09Cg=="
+    }
+  },
+  "studydesk": {
+    "notas": {
+      "titulo": "Studydesk 0.2.0 — atualização com um clique",
+      "itens": [
+        {
+          "texto": "Quando houver versão nova, aparece a pílula 🔄 Nova versão no topo. Você lê o que mudou e decide: atualizar agora, depois ou pular.",
+          "imagem": null
+        },
+        {
+          "texto": "Antes de atualizar, o Studydesk salva tudo, faz backup e guarda a versão atual. Se a nova não abrir direito, ele volta sozinho.",
+          "imagem": null
+        },
+        {
+          "texto": "Seus dados agora moram no Cofre (Documentos\\Studydesk), separados do programa. Em ⚙️ Sistema você pode mudá-lo de pasta, inclusive para o Google Drive.",
+          "imagem": null
+        }
+      ]
+    }
+  }
+}
