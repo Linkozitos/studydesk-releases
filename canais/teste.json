@@ -1,39 +1,39 @@
 {
-  "version": "0.4.2",
-  "notes": "Studydesk 0.4.2 — proteção dos estudos e do Console",
-  "pub_date": "2026-12-31T16:49:38Z",
+  "version": "0.4.3",
+  "notes": "StudyDesk 0.4.3 — Configurações de estudo",
+  "pub_date": "2026-12-31T19:01:45Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Linkozitos/studydesk-releases/releases/download/v0.4.2/Studydesk_0.4.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWtaMG9idzZhRWZUTUVrUm1VSjUvRXQ2MHorbGV3ZGtEZVBLektZWjhHMVphbmxleWJQa0VpaVBzaU5wUDU5REg0UE02a1Z3K3ZyVnVXNXZCK2kvZ3RITThmdjQ2U0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM1NjgxCWZpbGU6U3R1ZHlkZXNrXzAuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMgp1SGxVdGZCNlEzaTM4RDFoOEtwL1MzK0hLVmFsUlBRUjIxSlU3OCt5Um5yVFRCc2JqQ1BVWXZJRmZ0cVdVbGJmWXpCV2tiSS9reUQyWWJlam5tV2hDUT09Cg=="
+      "url": "https://github.com/Linkozitos/studydesk-releases/releases/download/v0.4.3/Studydesk_0.4.3_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWtaMG9idzZhRVN2QjQ3Q2w5S2ZweHd1NXRIclMvd1ZhNDBxaE55anVwNDc5R0d3YkpIdGNUNmpITkZRYUhGYlo3WkNwZ1lKSlJWUWl5OGdCaFJuWHh0UUNOSWR5eEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQzNjAyCWZpbGU6U3R1ZHlkZXNrXzAuNC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMwpFT0llZTdSU0ZyY1FzcitEcVRjL3c5VStwSHhtSjBvSXJSbnYwanpDTktJYkpGYUptTFRTL0dGNUVFblhwQTlHUUlmYXhwSUFJWmFlSUxBNjUxUTREZz09Cg=="
     }
   },
   "studydesk": {
     "notas": {
-      "titulo": "Studydesk 0.4.2 — proteção dos estudos e do Console",
+      "titulo": "StudyDesk 0.4.3 — Configurações de estudo",
       "itens": [
         {
-          "texto": "Antes de atualizar a 0.4.1, salve o trabalho aberto, feche o Studydesk e confira as últimas edições ao reabrir. Em Sistema, escolha a trilha Teste e clique em Verificar agora.",
+          "texto": "Abra Sistema ou use Ctrl + vírgula no Menu. Personalize a saudação, as frases, o relógio, as recomendações e as dicas de teclado.",
           "imagem": null
         },
         {
-          "texto": "Ao fechar, o Studydesk confere a gravação do último rascunho e das ferramentas. Se faltar a confirmação, a janela permanece aberta e explica como tentar de novo.",
+          "texto": "Em Tela e Console, escolha o tamanho do texto, o contraste e as animações. A largura do Console pode ser diferente no Menu e na aula.",
           "imagem": null
         },
         {
-          "texto": "O Console usa um perfil separado. Na primeira abertura, o aplicativo confere os dados anteriores e preserva o original. A bancada também guarda cópias na pasta de estudos.",
+          "texto": "Em Metas e foco, configure minutos de foco e exercícios por dia. Acompanhe o progresso em Hoje e ajuste os tempos e o som do Pomodoro.",
           "imagem": null
         },
         {
-          "texto": "Se o perfil do Console estiver vazio, escolha uma cópia para recuperar os documentos. A restauração verifica os registros e evita substituir dados diferentes.",
+          "texto": "Em Atalhos, escolha se P abre o Pomodoro e se Enter retoma a aula.",
           "imagem": null
         },
         {
-          "texto": "A versão anterior usa o perfil antigo do Console. Antes de voltar, faça e confira uma cópia. Evite editar o Console na versão antiga depois da migração para não criar dois históricos diferentes.",
+          "texto": "Em Dados e versões, verifique se há atualização, confira os caminhos e faça uma cópia verificada do Console. Para mudar de trilha, restaurar ou mover dados, use Abrir Atualizações e Cofre.",
           "imagem": null
         },
         {
-          "texto": "A busca leva ao macete escolhido, o Equacionador mantém a direção das setas e o Powerlab sinaliza casos em que os dados não distinguem os isômeros.",
+          "texto": "Se o arquivo de configurações mudar durante a edição, o app preserva o rascunho e avisa antes de sobrescrever. Se voltar a uma versão anterior, editar as configurações nela pode apagar as novas preferências.",
           "imagem": null
         }
       ]
