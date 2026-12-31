@@ -1,0 +1,42 @@
+{
+  "version": "0.5.0",
+  "notes": "StudyDesk 0.5.0 — Biblioteca, Dashboard e Agenda",
+  "pub_date": "2026-12-31T21:13:35Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Linkozitos/studydesk-releases/releases/download/v0.5.0/Studydesk_0.5.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWtaMG9idzZhRVlaSzMxL21JbFpsaFZ5Wm5DS1lZSWdYZmFhSHZxaXF2YmpEaXRiNjROTFNKVlNwbDZNMGRmUHV0TDhjeDB1SmtsSitjbkwwTTh1THN4aXgwT2I1dEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUxNTIwCWZpbGU6U3R1ZHlkZXNrXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMAo3NWZENm94NnBJL24vZ2xURWF1WHlUTVE4NVVnL2ZOUXhBS3ZMKzRkTExyM2Q2UGhhU1czWnVLTkJ1QzNVU3Z0U0lnQkFOUFhrTllCdUdsWWoydHNEUT09Cg=="
+    }
+  },
+  "studydesk": {
+    "notas": {
+      "titulo": "StudyDesk 0.5.0 — Biblioteca, Dashboard e Agenda",
+      "itens": [
+        {
+          "texto": "Na Biblioteca, importe PDFs de até 50 MiB para o Cofre e abra as cópias no leitor padrão do Windows. Salve links e notas, marque favoritos e filtre por desk. Remover da lista mantém o arquivo no Cofre.",
+          "imagem": null
+        },
+        {
+          "texto": "Na Agenda, marque provas, aulas, entregas, revisões e tarefas. Veja os prazos no Menu, conclua ou reabra compromissos. Se quiser criar uma cópia no Google Agenda, confirme o envio e salve no navegador.",
+          "imagem": null
+        },
+        {
+          "texto": "No Dashboard, acompanhe minutos de foco, exercícios, Pomodoros e dias de estudo nos últimos 7, 30, 90 ou 365 dias. Confira metas e prazos e abra os tópicos de Cálculo que precisam de revisão.",
+          "imagem": null
+        },
+        {
+          "texto": "Em Desks, crie matérias para organizar materiais e compromissos. A desk de Cálculo continua com as aulas e os exercícios integrados.",
+          "imagem": null
+        },
+        {
+          "texto": "Em Network, guarde links de perfis acadêmicos e profissionais. Use Ctrl + K no Menu para encontrar perfis, materiais, compromissos e desks.",
+          "imagem": null
+        },
+        {
+          "texto": "O organizador grava os registros no Cofre e guarda a versão anterior. Os novos painéis ficam disponíveis a partir da 0.5.0. A busca na web e a abertura de sites pedem confirmação.",
+          "imagem": null
+        }
+      ]
+    }
+  }
+}
