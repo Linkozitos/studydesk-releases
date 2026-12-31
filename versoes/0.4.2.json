@@ -1,0 +1,42 @@
+{
+  "version": "0.4.2",
+  "notes": "Studydesk 0.4.2 — proteção dos estudos e do Console",
+  "pub_date": "2026-12-31T16:49:38Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Linkozitos/studydesk-releases/releases/download/v0.4.2/Studydesk_0.4.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWtaMG9idzZhRWZUTUVrUm1VSjUvRXQ2MHorbGV3ZGtEZVBLektZWjhHMVphbmxleWJQa0VpaVBzaU5wUDU5REg0UE02a1Z3K3ZyVnVXNXZCK2kvZ3RITThmdjQ2U0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM1NjgxCWZpbGU6U3R1ZHlkZXNrXzAuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMgp1SGxVdGZCNlEzaTM4RDFoOEtwL1MzK0hLVmFsUlBRUjIxSlU3OCt5Um5yVFRCc2JqQ1BVWXZJRmZ0cVdVbGJmWXpCV2tiSS9reUQyWWJlam5tV2hDUT09Cg=="
+    }
+  },
+  "studydesk": {
+    "notas": {
+      "titulo": "Studydesk 0.4.2 — proteção dos estudos e do Console",
+      "itens": [
+        {
+          "texto": "Antes de atualizar a 0.4.1, salve o trabalho aberto, feche o Studydesk e confira as últimas edições ao reabrir. Em Sistema, escolha a trilha Teste e clique em Verificar agora.",
+          "imagem": null
+        },
+        {
+          "texto": "Ao fechar, o Studydesk confere a gravação do último rascunho e das ferramentas. Se faltar a confirmação, a janela permanece aberta e explica como tentar de novo.",
+          "imagem": null
+        },
+        {
+          "texto": "O Console usa um perfil separado. Na primeira abertura, o aplicativo confere os dados anteriores e preserva o original. A bancada também guarda cópias na pasta de estudos.",
+          "imagem": null
+        },
+        {
+          "texto": "Se o perfil do Console estiver vazio, escolha uma cópia para recuperar os documentos. A restauração verifica os registros e evita substituir dados diferentes.",
+          "imagem": null
+        },
+        {
+          "texto": "A versão anterior usa o perfil antigo do Console. Antes de voltar, faça e confira uma cópia. Evite editar o Console na versão antiga depois da migração para não criar dois históricos diferentes.",
+          "imagem": null
+        },
+        {
+          "texto": "A busca leva ao macete escolhido, o Equacionador mantém a direção das setas e o Powerlab sinaliza casos em que os dados não distinguem os isômeros.",
+          "imagem": null
+        }
+      ]
+    }
+  }
+}
